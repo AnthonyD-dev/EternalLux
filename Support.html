@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eternal Lux Support</title>
+<meta name="description" content="Guides, shortcuts and answers for Eternal Lux.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l5 11 11 3-11 3-5 11-5-11L0 16l11-3z' fill='%23c9a24d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0a;--panel:#12110f;--raised:#1f1c17;--gold:#c9a24d;--gold2:#f4dca0;--text:#e8e2d6;--muted:#968e80;--line:rgba(201,162,77,.22);--serif:"Cormorant Garamond","Playfair Display","Bodoni MT",Georgia,serif;--sans:"Inter","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background-color:#0a0a0a;background-image:radial-gradient(60% 42% at 10% -6%,rgba(201,162,77,.17),transparent 70%),radial-gradient(50% 36% at 96% 100%,rgba(201,162,77,.1),transparent 70%);background-attachment:fixed;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--text);font:300 16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;left:-8%;top:300px;width:62%;height:1px;background:linear-gradient(90deg,transparent,rgba(244,220,160,.95) 58%,transparent);rotate:-26deg;transform-origin:0 50%;filter:drop-shadow(0 0 8px rgba(201,162,77,.9));opacity:.5;pointer-events:none;z-index:-1}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(115deg,transparent 38%,rgba(201,162,77,.05) 50%,transparent 62%)}
+a{color:var(--gold2);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:auto;padding:0 24px;position:relative}
+section{padding:84px 0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.1}
+h1{font-size:clamp(2.8rem,7vw,5rem);background:linear-gradient(180deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(2rem,4vw,2.8rem)}h3{font-size:1.45rem;color:var(--gold2)}
+.eyebrow{display:flex;align-items:center;gap:14px;text-transform:uppercase;letter-spacing:.38em;font-size:.7rem;color:var(--muted);margin-bottom:16px}
+.eyebrow::after{content:"";width:64px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.lead{color:var(--muted);max-width:620px;margin:14px 0 0;font-size:1.05rem}
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--serif);font-size:1.5rem;letter-spacing:.14em;color:var(--gold2);text-transform:uppercase}.logo:hover{text-decoration:none}
+.links{display:flex;gap:6px}
+.links a{padding:8px 14px;border-radius:999px;color:var(--muted);font-size:.9rem;letter-spacing:.04em;transition:color .3s,background .3s}
+.links a:hover,.links a.on{color:var(--gold2);background:rgba(201,162,77,.1);text-decoration:none}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--gold2);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}
+.hero{padding:96px 0 40px}
+.search{position:relative;max-width:620px;margin-top:34px}
+.search input{width:100%;padding:18px 74px 18px 52px;background:rgba(18,17,15,.85);border:1px solid var(--line);border-radius:14px;color:var(--text);font:inherit;font-size:1.05rem;transition:border-color .3s,box-shadow .3s}
+.search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,77,.12)}
+.search svg{position:absolute;left:18px;top:50%;translate:0 -50%;width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:1.6}
+.search kbd{position:absolute;right:16px;top:50%;translate:0 -50%}
+kbd{font:500 .76rem ui-monospace,Consolas,monospace;padding:3px 8px;border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;background:var(--raised);color:var(--gold2)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:34px}
+.card{display:block;background:linear-gradient(180deg,rgba(31,28,23,.72),rgba(18,17,15,.72));border:1px solid var(--line);border-radius:16px;padding:26px;color:inherit;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+a.card:hover,.card.hov:hover{transform:translateY(-5px);border-color:rgba(201,162,77,.6);box-shadow:0 18px 44px -20px rgba(201,162,77,.5);text-decoration:none}
+.card p{margin:10px 0 0;color:var(--muted);font-size:.95rem}
+.ico{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);margin-bottom:16px;font-family:var(--serif);font-size:1.2rem}
+.steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:34px}
+.step{counter-increment:s;position:relative;padding:26px 26px 26px 78px;border:1px solid var(--line);border-radius:16px;background:rgba(18,17,15,.6)}
+.step::before{content:counter(s);position:absolute;left:24px;top:22px;font-family:var(--serif);font-size:2.8rem;line-height:1;color:var(--gold)}
+.step p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.tbl{overflow-x:auto;margin-top:30px;border:1px solid var(--line);border-radius:16px;background:rgba(18,17,15,.6)}
+table{width:100%;border-collapse:collapse;min-width:420px}
+td{padding:15px 22px;border-bottom:1px solid rgba(201,162,77,.1)}tr:last-child td{border:0}td:first-child{white-space:nowrap;width:1%}td:last-child{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 18px}
+.chip{font:inherit;font-size:.85rem;letter-spacing:.04em;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--muted);cursor:pointer;transition:all .3s}
+.chip:hover{color:var(--gold2);border-color:var(--gold)}
+.chip[aria-pressed=true]{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#15110a;border-color:transparent;font-weight:500}
+.count{color:var(--muted);font-size:.85rem;margin:0 0 14px}
+.faq{border:1px solid var(--line);border-radius:14px;background:rgba(18,17,15,.6);margin-bottom:12px;transition:border-color .3s,background .3s}
+.faq[hidden]{display:none}.faq[open]{border-color:rgba(201,162,77,.55);background:rgba(31,28,23,.7)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 56px 18px 22px;position:relative;font-weight:400}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;translate:0 -50%;color:var(--gold);font-size:1.5rem;transition:rotate .3s}
+.faq[open] summary::after{rotate:45deg}
+.faq p{margin:0;padding:0 22px 20px;color:var(--muted)}
+.empty{padding:34px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+ol.check{margin:30px 0 0;padding:0;list-style:none;counter-reset:c}
+ol.check li{counter-increment:c;padding:18px 22px 18px 64px;position:relative;border-left:1px solid var(--line);margin-left:18px}
+ol.check li::before{content:counter(c);position:absolute;left:-19px;top:16px;width:36px;height:36px;border-radius:50%;background:var(--bg);border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font-family:var(--serif);font-size:1.1rem}
+ol.check li b{display:block;font-weight:500;color:var(--text)}ol.check li span{color:var(--muted)}
+form{display:grid;gap:18px;grid-template-columns:1fr 1fr;margin-top:30px;max-width:760px}
+.f{display:flex;flex-direction:column;gap:6px}.f.full{grid-column:1/-1}
+label{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{font:inherit;color:var(--text);background:rgba(18,17,15,.85);border:1px solid var(--line);border-radius:12px;padding:13px 16px;transition:border-color .3s,box-shadow .3s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,77,.12)}
+input[aria-invalid=true],textarea[aria-invalid=true]{border-color:#cd6060}
+input[readonly]{color:var(--muted)}textarea{min-height:140px;resize:vertical}
+.err{color:#e08a8a;font-size:.8rem;min-height:1em}
+.btn{font:inherit;letter-spacing:.06em;padding:13px 26px;border-radius:12px;border:1px solid var(--gold);background:none;color:var(--gold2);cursor:pointer;transition:all .3s}
+.btn:hover{background:rgba(201,162,77,.14);box-shadow:0 0 28px -6px rgba(201,162,77,.6)}
+.btn.solid{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#15110a;border-color:transparent;font-weight:500}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+footer{margin-top:90px;border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#toasts{position:fixed;right:22px;bottom:22px;display:grid;gap:10px;z-index:50}
+.toast{width:min(340px,calc(100vw - 44px));padding:14px 18px 14px 24px;border:1px solid rgba(201,162,77,.45);border-radius:12px;background:var(--raised);box-shadow:0 18px 40px -16px #000;position:relative;opacity:0;translate:40px 0;transition:opacity .4s,translate .4s cubic-bezier(.2,.7,.2,1)}
+.toast.in{opacity:1;translate:0 0}
+.toast::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:3px;border-radius:2px;background:var(--gold)}
+.toast b{display:block;font-weight:500}.toast span{color:var(--muted);font-size:.9rem}
+#top{position:fixed;left:22px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--raised);color:var(--gold2);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40;font-size:1.1rem}
+#top.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;translate:0 16px;transition:opacity .8s,translate .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;translate:0 0}
+@media(max-width:760px){.burger{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:rgba(10,10,10,.97);padding:12px 24px 20px;border-bottom:1px solid var(--line)}.links.open{display:flex}form{grid-template-columns:1fr}.hero{padding-top:60px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.rv{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#top-of-page">Eternal Lux</a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="links">Menu</button>
+<div class="links" id="links">
+<a href="#guide">Guide</a><a href="#shortcuts">Shortcuts</a><a href="#faq">FAQ</a><a href="#fix">Troubleshooting</a><a href="#contact">Contact</a>
+</div></nav></div></header>
+
+<main id="top-of-page">
+<section class="hero"><div class="wrap">
+<div class="eyebrow rv">Support center &middot; <span id="ver"></span></div>
+<h1 class="rv">How can we help?</h1>
+<p class="lead rv">Guides, shortcuts and answers for Eternal Lux, your launcher, in black and gold.</p>
+<div class="search rv">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21" stroke-linecap="round"/></svg>
+<input id="q" type="search" placeholder="Search help topics…" aria-label="Search help topics" autocomplete="off">
+<kbd>Ctrl K</kbd>
+</div>
+<div class="grid">
+<a class="card rv" href="#guide"><div class="ico">1</div><h3>Quick start</h3><p>Meet the greeting, the command palette and your launcher tiles.</p></a>
+<a class="card rv" href="#shortcuts"><div class="ico">2</div><h3>Shortcuts</h3><p>Every key you need, on one page.</p></a>
+<a class="card rv" href="#fix"><div class="ico">3</div><h3>Troubleshooting</h3><p>A short checklist for flicker, missing icons and tiles that won’t open.</p></a>
+<a class="card rv" href="#contact"><div class="ico">4</div><h3>Contact us</h3><p>Can’t find an answer? Send us a message.</p></a>
+</div></div></section>
+
+<section id="guide"><div class="wrap">
+<div class="eyebrow rv">Guide</div><h2 class="rv">Getting started</h2>
+<p class="lead rv">Three things to try in your first minute.</p>
+<div class="steps">
+<div class="step rv"><h3>Open the app</h3><p>A greeting for the time of day, your name and a live clock fade in, followed by your launcher tiles.</p></div>
+<div class="step rv"><h3>Press Ctrl+K</h3><p>The command palette opens. Type a few letters, use the arrow keys and press Enter.</p></div>
+<div class="step rv"><h3>Click a tile</h3><p>Tiles bloom into full colour on hover. Click one to launch it. A notification confirms.</p></div>
+</div>
+<div class="grid">
+<div class="card hov rv"><div class="ico">&#10022;</div><h3>Greeting &amp; clock</h3><p>A time-aware welcome on the left and the date and time on the right. The colon blinks softly each second.</p></div>
+<div class="card hov rv"><div class="ico">&#8984;</div><h3>Command palette</h3><p>Search apps, folders, websites and actions with fuzzy matching. Typing “ntp” finds Notepad.</p></div>
+<div class="card hov rv"><div class="ico">&#9638;</div><h3>Launcher tiles</h3><p>Gold silhouettes at rest, full colour on hover. The grid re-wraps when you resize the window.</p></div>
+<div class="card hov rv"><div class="ico">&#9676;</div><h3>Notifications</h3><p>Small gold-edged toasts slide in at the bottom right. Hover to pause, click to dismiss.</p></div>
+</div></div></section>
+
+<section id="shortcuts"><div class="wrap">
+<div class="eyebrow rv">Reference</div><h2 class="rv">Keyboard &amp; mouse</h2>
+<div class="tbl rv"><table>
+<tr><td><kbd>Ctrl</kbd> + <kbd>K</kbd></td><td>Open or close the command palette (works while Eternal Lux is in front)</td></tr>
+<tr><td><kbd>&uarr;</kbd> <kbd>&darr;</kbd></td><td>Move through palette results</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Run the highlighted command</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Close the palette</td></tr>
+<tr><td><kbd>Alt</kbd> + <kbd>F4</kbd></td><td>Quit with a smooth fade-out</td></tr>
+<tr><td>Hover a tile</td><td>Lift, glow and full-colour icon</td></tr>
+<tr><td>Click a tile</td><td>Launch the app, folder or website</td></tr>
+<tr><td>Hover a notification</td><td>Pause its timer</td></tr>
+<tr><td>Click a notification</td><td>Dismiss it</td></tr>
+</table></div></div></section>
+
+<section id="faq"><div class="wrap">
+<div class="eyebrow rv">Answers</div><h2 class="rv">Frequently asked questions</h2>
+<div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+<p class="count" id="count" aria-live="polite"></p>
+<div id="list"></div>
+<div class="empty" id="empty" hidden>Nothing matches your search. <a href="#contact">Ask us directly</a> and we’ll help.</div>
+</div></section>
+
+<section id="fix"><div class="wrap">
+<div class="eyebrow rv">Troubleshooting</div><h2 class="rv">Something not right?</h2>
+<p class="lead rv">Work through these in order. Most issues clear up by step three.</p>
+<ol class="check">
+<li class="rv"><b>Restart Eternal Lux</b><span>Close it with the Quit button, then open it again.</span></li>
+<li class="rv"><b>Read the notification</b><span>A red notification explains why a tile didn’t open, such as a moved or uninstalled app.</span></li>
+<li class="rv"><b>Check the target</b><span>Try opening the app, folder or link directly in Windows. If that fails, the tile will too.</span></li>
+<li class="rv"><b>Update your graphics driver</b><span>Flicker or stuttering animations are usually fixed by a current driver and by closing heavy background apps.</span></li>
+<li class="rv"><b>Check your region settings</b><span>The date and 12/24-hour style follow Windows. Adjust them under Time &amp; language.</span></li>
+<li class="rv"><b>Still stuck?</b><span><a href="#contact">Send us the details</a> with your Windows version and what you saw.</span></li>
+</ol></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="eyebrow rv">Contact</div><h2 class="rv">Talk to us</h2>
+<p class="lead rv">Tell us what happened and we’ll reply by email. Your message opens in your email app, addressed to <a id="mail" href="#"></a>.</p>
+<form id="form" novalidate class="rv">
+<div class="f"><label for="name">Name</label><input id="name" name="name" required autocomplete="name"><span class="err"></span></div>
+<div class="f"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"><span class="err"></span></div>
+<div class="f"><label for="win">Windows version</label><select id="win" name="win"><option>Windows 11</option><option>Windows 10</option><option>Other</option></select></div>
+<div class="f"><label for="ver2">App version</label><input id="ver2" name="ver" readonly></div>
+<div class="f full"><label for="topic">Topic</label><select id="topic" name="topic"><option>Launcher tiles</option><option>Command palette</option><option>Display or animation</option><option>Notifications</option><option>Feature request</option><option>Something else</option></select></div>
+<div class="f full"><label for="msg">Message</label><textarea id="msg" name="msg" required></textarea><span class="err"></span></div>
+<div class="f full actions"><button class="btn solid" type="submit">Send message</button><button class="btn" type="button" id="copy">Copy message</button></div>
+</form></div></section>
+</main>
+
+<footer><div class="wrap"><span>&copy; <span id="yr"></span> Eternal Lux. All rights reserved.</span><span>Black, gold and nothing extra.</span></div></footer>
+<button id="top" aria-label="Back to top">&uarr;</button>
+<div id="toasts" aria-live="polite"></div>
+
+<script>
+const CONFIG={email:"eternallux@gmail.com",version:"v1.8"};
+const FAQ=[
+["Getting started","How do I open the command palette?","Press Ctrl+K while Eternal Lux is in front. Press Ctrl+K or Esc to close it, or just click elsewhere. It isn’t a global shortcut, so it only works while the app is focused."],
+["Getting started","What can I type into the palette?","The names of your apps, folders and websites, plus actions such as Replay greeting, Minimize, Toggle 24-hour clock and Quit. Matching is forgiving: typing the letters in order, like “ntp”, finds Notepad."],
+["Getting started","Where does the name in the greeting come from?","It’s your Windows user name, capitalised. The greeting itself changes with the time of day: morning, afternoon or evening."],
+["Launcher","How do I launch something?","Click its tile. A gold notification confirms that it’s launching, or a red one explains what went wrong."],
+["Launcher","Why do some tiles show a letter instead of an icon?","Websites and anything without an icon of its own get a gold monogram in a ring, using the first letter of the name."],
+["Launcher","Why are the icons gold until I hover?","That’s the design. Icons rest as soft gold silhouettes so mismatched app colours never clash with the theme, then bloom into full colour when you hover."],
+["Launcher","Can I add my own tiles?","Not from inside the app yet. If there’s something you’d like to see, send it through the contact form below."],
+["Display","How do I switch to 24-hour time?","Open the palette with Ctrl+K and run Toggle 24-hour clock. Run it again to switch back."],
+["Display","The date is in the wrong language or format.","The date follows your Windows region settings. Change them under Settings, Time &amp; language, Language &amp; region, then restart Eternal Lux."],
+["Display","The window flickers or animations stutter.","Update your graphics driver, close heavy background apps and restart Eternal Lux. If it continues, contact us with your Windows version and when it happens (at launch, on opening the palette, or while hovering tiles)."],
+["Notifications","How do notifications behave?","They slide in at the bottom right and stack, up to four at a time. Hovering pauses a notification’s timer, and clicking dismisses it."],
+["Troubleshooting","A tile does nothing, or I see “Couldn’t open”.","The app or folder has probably moved or been uninstalled, or the link is invalid. The red notification includes the reason from Windows. Try opening the target directly to confirm."],
+["Troubleshooting","How do I minimize or quit?","Use the minimize or quit buttons, or run Minimize or Quit from the palette. The window fades smoothly in both cases, and Alt+F4 fades out too. Restore a minimized window from the taskbar."]
+].map(([c,q,a])=>({c,q,a}));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$("#yr").textContent=new Date().getFullYear();
+$("#ver").textContent="Version "+CONFIG.version.replace(/^v/,"");
+$("#ver2").value=CONFIG.version;
+$("#mail").textContent=CONFIG.email;$("#mail").href="mailto:"+CONFIG.email;
+
+function toast(t,m){const e=document.createElement("div");e.className="toast";e.innerHTML="<b></b><span></span>";e.firstChild.textContent=t;e.lastChild.textContent=m||"";$("#toasts").append(e);requestAnimationFrame(()=>e.classList.add("in"));setTimeout(()=>{e.classList.remove("in");setTimeout(()=>e.remove(),450)},3800)}
+
+// FAQ render + filter
+$("#list").innerHTML=FAQ.map(f=>`<details class="faq" data-cat="${f.c}"><summary>${f.q}</summary><p>${f.a}</p></details>`).join("");
+let cat="All",term="",scrolled=false;
+const cats=["All",...new Set(FAQ.map(f=>f.c))];
+$("#chips").innerHTML=cats.map(c=>`<button class="chip" type="button" aria-pressed="${c==="All"}">${c}</button>`).join("");
+$("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.textContent;$$(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));apply()});
+function apply(){let n=0;$$(".faq").forEach(d=>{const ok=(cat==="All"||d.dataset.cat===cat)&&(!term||d.textContent.toLowerCase().includes(term));d.hidden=!ok;if(ok)n++});
+$("#count").textContent=n+(n===1?" answer":" answers")+(term?" for “"+term+"”":"");$("#empty").hidden=n>0}
+$("#q").addEventListener("input",e=>{term=e.target.value.trim().toLowerCase();apply();if(term&&!scrolled){scrolled=true;$("#faq").scrollIntoView({behavior:"smooth"})}if(!term)scrolled=false});
+addEventListener("keydown",e=>{const typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"||(e.key==="/"&&!typing)){e.preventDefault();scrollTo({top:0,behavior:"smooth"});$("#q").focus()}
+if(e.key==="Escape"&&document.activeElement===$("#q")){$("#q").value="";term="";apply();$("#q").blur()}});
+apply();
+
+// nav, reveal, back-to-top
+$("#burger").addEventListener("click",()=>{const o=$("#links").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)});
+$$(".links a").forEach(a=>a.addEventListener("click",()=>{$("#links").classList.remove("open");$("#burger").setAttribute("aria-expanded",false)}));
+if("IntersectionObserver"in window){
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});$$(".rv").forEach(el=>io.observe(el));
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)$$(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+x.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+$$("main section[id]").forEach(s=>so.observe(s))}else $$(".rv").forEach(el=>el.classList.add("in"));
+addEventListener("scroll",()=>$("#top").classList.toggle("show",scrollY>600),{passive:true});
+$("#top").addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));
+
+// contact form
+const form=$("#form");
+function check(el){const v=el.value.trim();let m="";if(el.required&&!v)m="Please fill this in.";else if(el.type==="email"&&v&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))m="Enter a valid email address.";
+el.setAttribute("aria-invalid",!!m);el.parentNode.querySelector(".err").textContent=m;return !m}
+form.addEventListener("input",e=>{if(e.target.getAttribute("aria-invalid")==="true")check(e.target)});
+function build(){const d=Object.fromEntries(new FormData(form));return{subject:`[Eternal Lux ${d.ver}] ${d.topic}`,body:`${d.msg}\n\n---\nName: ${d.name}\nEmail: ${d.email}\nApp: Eternal Lux ${d.ver}\nSystem: ${d.win}\nTopic: ${d.topic}`}}
+form.addEventListener("submit",e=>{e.preventDefault();const bad=[...form.querySelectorAll("[required]")].filter(el=>!check(el));
+if(bad.length){bad[0].focus();toast("Almost there","Please complete the highlighted fields.");return}
+const m=build();location.href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent(m.subject)+"&body="+encodeURIComponent(m.body);
+toast("Opening your email app","If nothing opens, use Copy message and email "+CONFIG.email+".")});
+$("#copy").addEventListener("click",async()=>{if(![...form.querySelectorAll("[required]")].map(check).every(Boolean)){toast("Nothing to copy yet","Please complete the highlighted fields.");return}
+const m=build(),t="To: "+CONFIG.email+"\nSubject: "+m.subject+"\n\n"+m.body;
+try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove()}
+toast("Copied","Paste it into an email to "+CONFIG.email+".")});
+</script>
+</body>
+</html>
